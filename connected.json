@@ -1,0 +1,29 @@
+{
+ "title": "one connected component, 8 complexes: deficiency 4",
+ "species": ["A", "B", "C", "D"],
+ "reactions": [
+  ["3A + B", "D + A + 2B", 2],
+  ["D + A + 2B", "3A + B", 7],
+  ["D + A + 2B", "3B + C", 2],
+  ["3B + C", "A + B + 2C", 2],
+  ["A + B + 2C", "3B + C", 7],
+  ["A + B + 2C", "3C + D", 2],
+  ["3C + D", "B + C + 2D", 2],
+  ["B + C + 2D", "3C + D", 7],
+  ["B + C + 2D", "3D + A", 2],
+  ["3D + A", "C + D + 2A", 2],
+  ["C + D + 2A", "3D + A", 7],
+  ["C + D + 2A", "3A + B", 2]
+ ],
+ "zero_on": [
+  "A^2 + C^2 - 5/2*B*D",
+  "B^2 + D^2 - 5/2*A*C"
+ ],
+ "multipliers": {
+  "A": ["- 4*A*B", "2*B*C + 2*D*A"],
+  "B": ["2*A*B + 2*C*D", "- 4*B*C"],
+  "C": ["- 4*C*D", "2*B*C + 2*D*A"],
+  "D": ["2*A*B + 2*C*D", "- 4*D*A"]
+ },
+ "point": {"A": 2, "B": 2, "C": 1, "D": 1}
+}

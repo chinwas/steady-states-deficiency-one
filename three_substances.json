@@ -1,0 +1,24 @@
+{
+ "title": "the same network without D: deficiency 1 with three substances",
+ "species": ["A", "B", "C"],
+ "reactions": [
+  ["A + B + 2C", "2B + 2C", 5],
+  ["2B + 2C", "A + B + 2C", 2],
+  ["B + C", "2C", 5],
+  ["2C", "B + C", 2],
+  ["2A + C", "2A", 5],
+  ["2A", "2A + C", 2],
+  ["A + 2B", "2A + 2B", 5],
+  ["2A + 2B", "A + 2B", 2]
+ ],
+ "zero_on": [
+  "B*C + A - 5/2*A*C",
+  "C + B*A - 5/2*B"
+ ],
+ "multipliers": {
+  "A": ["2*B*C", "-2*A*B"],
+  "B": ["-2*B*C", "2*C"],
+  "C": ["2*A", "-2*C"]
+ },
+ "point": {"A": "1/2", "B": "1", "C": "2"}
+}

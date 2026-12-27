@@ -1,0 +1,32 @@
+{
+ "title": "six substances in a ring: deficiency 1, a surface of steady states",
+ "species": ["A", "B", "C", "D", "E", "F"],
+ "reactions": [
+  ["A + B + C + 2D + F", "2B + C + 2D + F", 5],
+  ["2B + C + 2D + F", "A + B + C + 2D + F", 2],
+  ["A + B + C + D + 2E", "A + 2C + D + 2E", 5],
+  ["A + 2C + D + 2E", "A + B + C + D + 2E", 2],
+  ["B + C + D + E + 2F", "B + 2D + E + 2F", 5],
+  ["B + 2D + E + 2F", "B + C + D + E + 2F", 2],
+  ["2A + C + D + E + F", "2A + C + 2E + F", 5],
+  ["2A + C + 2E + F", "2A + C + D + E + F", 2],
+  ["A + 2B + D + E + F", "A + 2B + D + 2F", 5],
+  ["A + 2B + D + 2F", "A + 2B + D + E + F", 2],
+  ["A + B + 2C + E + F", "2A + B + 2C + E", 5],
+  ["2A + B + 2C + E", "A + B + 2C + E + F", 2]
+ ],
+ "zero_on": [
+  "B*D + A*E - 5/2*A*D",
+  "C*E + B*F - 5/2*B*E",
+  "D*F + C*A - 5/2*C*F"
+ ],
+ "multipliers": {
+  "A": ["2*B*C*D*F", "0", "-2*A*B*C*E"],
+  "B": ["-2*B*C*D*F", "2*A*C*D*E", "0"],
+  "C": ["0", "-2*A*C*D*E", "2*B*D*E*F"],
+  "D": ["2*A*C*E*F", "0", "-2*B*D*E*F"],
+  "E": ["-2*A*C*E*F", "2*A*B*D*F", "0"],
+  "F": ["0", "-2*A*B*D*F", "2*A*B*C*E"]
+ },
+ "point": {"A": 1, "B": 2, "C": 4, "D": 8, "E": 4, "F": 2}
+}
